@@ -1,0 +1,58 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Tam Not Yazılı | Başarıya Giden Yol</title>
+</head>
+<body class="bg-white dark:bg-slate-900 text-slate-900 dark:text-white transition-colors duration-300">
+
+    <nav class="p-4 border-b border-slate-200 dark:border-slate-800 flex justify-between items-center sticky top-0 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md">
+        <h1 class="text-xl font-bold tracking-tight text-blue-900 dark:text-blue-400">TAM NOT <span class="font-light">YAZILI</span></h1>
+        
+        <div class="relative w-1/3">
+            <input type="text" id="site-search" placeholder="Konu veya branş ara..." 
+                class="w-full px-4 py-1.5 rounded-full bg-slate-100 dark:bg-slate-800 border-none focus:ring-2 focus:ring-blue-500 text-sm outline-none">
+        </div>
+
+        <button id="theme-toggle" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800">🌙</button>
+    </nav>
+
+    <header class="py-16 px-6 text-center max-w-4xl mx-auto">
+        <h2 class="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">
+            Eksiksiz Notlar, <span class="text-blue-600">Tam Puanlar.</span>
+        </h2>
+        <p class="text-slate-500 dark:text-slate-400 text-lg mb-8">
+            Tüm derslerin güncel konu anlatımları ve sunumları tek bir platformda.
+        </p>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 pb-20">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="p-6 rounded-2xl bg-blue-50 dark:bg-slate-800 hover:shadow-xl transition-all cursor-pointer border border-blue-100 dark:border-slate-700 group">
+                <div class="text-3xl mb-3 group-hover:scale-110 transition-transform">📐</div>
+                <h3 class="font-bold">Matematik</h3>
+                <p class="text-xs text-slate-400 mt-2">124 Konu Anlatımı</p>
+            </div>
+            
+            <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800 hover:shadow-xl transition-all cursor-pointer border border-slate-100 dark:border-slate-700 group">
+                <div class="text-3xl mb-3 group-hover:scale-110 transition-transform">🧪</div>
+                <h3 class="font-bold">Fen Bilimleri</h3>
+                <p class="text-xs text-slate-400 mt-2">89 Konu Anlatımı</p>
+            </div>
+            </div>
+    </main>
+
+    <script>
+        // Basit Dark Mode ve Arama Kontrolü
+        const searchInput = document.getElementById('site-search');
+        searchInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter' && searchInput.value === 'admin-giris') {
+                alert('Yönetim Paneline Yönlendiriliyorsunuz...');
+                // window.location.href = "/admin"; // Buraya panel linki gelecek
+            }
+        });
+    </script>
+</body>
+</html>
